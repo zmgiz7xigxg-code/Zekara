@@ -59,12 +59,10 @@ class DioHelper {
     print('DioHelper initialized with baseUrl: $baseUrl');
   }
 
-  static Future<bool> _hasInternet() async {
-    final result = await Connectivity().checkConnectivity();
-    return result.contains(ConnectivityResult.wifi) ||
-        result.contains(ConnectivityResult.mobile) ||
-        result.contains(ConnectivityResult.ethernet);
+    static Future<bool> _hasInternet() async {
+    return true;
   }
+
 
   // -------------------------
   // Basic HTTP operations
