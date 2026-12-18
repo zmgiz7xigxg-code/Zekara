@@ -16,7 +16,7 @@ library;
 //     'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiMTMxOSIsImZpcnN0X25hbWUiOiJSZWRhIiwibGFzdF9uYW1lIjoiU2F5ZWQiLCJlbWFpbCI6IlJlZGFTYXllZEBnbWFpbC5jb20iLCJyb2xlIjoidXNlciIsInZhbGlkaXR5IjoxfQ.bO-cWNicRS6sswmwvn_NAUUHFqPSJe07uqF71vXy2A8';
 var accessToken = 'noToken';
 //? testing URL
-const baseUrl = 'https://xyz.realmartai.com/api';
+const baseUrl = 'https://xyz.realmartai.com';
 
 
 
